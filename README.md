@@ -69,3 +69,4 @@ You can drag a built phrase onto a MIDI track so it becomes editable notes, and 
 East West, Voices Of Opera, and related marks are trademarks of East West Sounds, Inc. This page is an independent quick-start reference and is not affiliated with or endorsed by the vendor.
 
 <!-- m:acbc049da7 -->
+
